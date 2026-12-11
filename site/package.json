@@ -10,12 +10,12 @@
     "og": "node scripts/og.mjs"
   },
   "dependencies": {
-    "@astrojs/starlight": "0.43.1",
-    "@fontsource/chakra-petch": "5.3.0",
-    "@fontsource/inter": "5.3.0",
-    "@fontsource/jetbrains-mono": "5.3.0",
+    "@astrojs/starlight": "0.43.2",
+    "@fontsource/chakra-petch": "5.3.1",
+    "@fontsource/inter": "5.3.1",
+    "@fontsource/jetbrains-mono": "5.3.1",
     "@fortawesome/fontawesome-free": "7.3.1",
-    "astro": "7.4.13",
+    "astro": "7.4.14",
     "hast-util-from-html": "2.1.0",
     "hast-util-sanitize": "5.0.2",
     "hast-util-to-html": "9.0.7"
